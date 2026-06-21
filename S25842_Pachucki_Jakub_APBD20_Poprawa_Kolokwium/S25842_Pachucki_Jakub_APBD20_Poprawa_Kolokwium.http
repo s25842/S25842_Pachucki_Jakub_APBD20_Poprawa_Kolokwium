@@ -1,0 +1,6 @@
+@S25842_Pachucki_Jakub_APBD20_Poprawa_Kolokwium_HostAddress = http://localhost:5053
+
+GET {{S25842_Pachucki_Jakub_APBD20_Poprawa_Kolokwium_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
